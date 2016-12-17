@@ -4,7 +4,7 @@ gonzo is an implementation of the [Non Session Manager OSC Protocol](http://non.
 
 ## Why
 
-Because nsmd is a GUI program and I want to have a purely terminal-based program.
+We want to have a purely terminal-based program with no dependencies on Jack and NTK.
 
 ## Who
 
