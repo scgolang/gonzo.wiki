@@ -1,8 +1,12 @@
+# Overview
+
 The gonzo API is implemented as OSC over UDP.
 See [this](http://opensoundcontrol.org/spec-1_0) for more info about OSC.
 For a high level overview of what gonzo is and what it does, please see [Overview](https://github.com/scgolang/gonzo/wiki/Overview).
 
 ## How to use these docs
+
+### OSC Message Format
 
 Every OSC command has an address and a list of arguments.
 Each argument has a type.
@@ -24,6 +28,27 @@ The types of arguments supported by gonzo are exactly what is supported in OSC 1
 * `f`: 32-bit float
 * `s`: string
 * `b`: blob
+
+### Replies
+
+The reply messages from gonzo are exactly what [nsmd](http://non.tuxfamily.org/nsm/API.html#n:1.2.7.) uses.
+A reply from gonzo to a client will be of two forms:
+
+#### Success
+
+```
+/reply s:address s:message
+```
+
+#### Error
+
+```
+/error s:address i:code s:message
+```
+
+##### Notes
+
+* See the [nsmd documentation](http://non.tuxfamily.org/nsm/API.html#n:1.2.5.) for the list of error codes.
 
 ## Add a client
 
