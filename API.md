@@ -64,3 +64,19 @@ A reply from gonzo to a client will be of two forms:
 ```
 /nsm/server/add s:name s:executable
 ```
+
+[top](#contents)
+
+# List Clients
+
+## Request
+
+```
+/nsm/server/clients
+```
+
+### Notes
+
+* _This method is not part of the nsmd API_
+
+[top](#contents)
