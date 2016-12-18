@@ -90,7 +90,7 @@ an integer `num_clients` that indicates how many clients are part of the current
 The arguments that follow are in groups of 6, and are described under [Client Arguments](#client-arguments).
 
 ```
-/reply "/nsm/server/clients" i:num_clients [ CLIENT_ARGUMENTS [ ... CLIENT_ARGUMENTS ] ]
+/reply "/nsm/server/clients" i:num_clients [CLIENT_ARGUMENTS [... CLIENT_ARGUMENTS ]]
 ```
 
 ### Client Arguments
@@ -109,6 +109,8 @@ If there is an error then the [standard error reply](#replies) will be sent.
 
 # List Sessions
 
+List all the sessions that are visible to a gonzo server.
+
 ## Request
 
 ```
@@ -117,8 +119,16 @@ If there is an error then the [standard error reply](#replies) will be sent.
 
 ## Reply
 
+The reply for this endpoint contains the address `/nsm/server/list` followed by
+an integer `num_sessions` that indicates how many sessions are visible to the gonzo server.
+The arguments that follow are the names of the sessions.
+
 ```
-/reply
+/reply "/nsm/server/list" i:num_sessions [s:session_name [... s:session_name]]
 ```
+
+### Notes
+
+* _The reply format for this message is different than what nsmd uses._
 
 [top](#contents)
