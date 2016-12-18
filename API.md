@@ -2,6 +2,7 @@
 
 * [Introduction](#introduction)
 * [Add Client](#add-client)
+* [Client Announce](#client-announce)
 * [List Clients](#list-clients)
 * [List Sessions](#list-sessions)
 
@@ -44,7 +45,7 @@ A reply from gonzo to a client will (usually) be of two forms:
 #### Success
 
 ```
-/reply s:address s:message
+/reply s:address [ARG [... ARG]]
 ```
 
 #### Error
@@ -66,6 +67,32 @@ A reply from gonzo to a client will (usually) be of two forms:
 ```
 /nsm/server/add s:name s:executable
 ```
+
+# Client Announce
+
+This is the message sent by clients to announce themselves to an nsm server.
+
+See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for nsmd.
+
+## Request
+
+```
+/nsm/server/announce s:application_name s:capabilities s:executable_name i:major i:minor i:pid
+```
+
+### Notes
+
+* If you are writing a Go client with `github.com/scgolang/nsm` then your client is automatically announced when you call [NewClient](https://godoc.org/github.com/scgolang/nsm#NewClient). This method uses the `NSM_URL` environment variable to contact an nsm server.
+
+## Reply
+
+```
+/reply "/nsm/server/announce" s:message s:name_of_session_manager s:capabilities
+```
+
+### Notes
+
+* `name_of_session_manager` will be set to `gonzo`
 
 [top](#contents)
 
