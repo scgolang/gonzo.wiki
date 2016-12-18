@@ -1,3 +1,8 @@
+# Contents
+
+* [Overview](#overview)
+*
+
 # Overview
 
 The gonzo API is implemented as OSC over UDP.
@@ -50,9 +55,9 @@ A reply from gonzo to a client will be of two forms:
 
 * See the [nsmd documentation](http://non.tuxfamily.org/nsm/API.html#n:1.2.5.) for the list of error codes.
 
-# Commands
+[top](#contents)
 
-## Add a client
+# Add a client
 
 ```
 /nsm/server/add s:name s:executable
