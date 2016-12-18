@@ -5,6 +5,7 @@
 * [Client Announce](#client-announce)
 * [List Clients](#list-clients)
 * [List Sessions](#list-sessions)
+* [Ping](#ping)
 
 # Introduction
 
@@ -157,5 +158,27 @@ The arguments that follow are the names of the sessions.
 ### Notes
 
 * _The reply format for this message is different than what nsmd uses._
+
+[top](#contents)
+
+# Ping
+
+Request a pong from gonzo.
+
+## Notes
+
+* _This method is not part of the nsmd API._
+
+## Request
+
+```
+/ping
+```
+
+## Reply
+
+```
+/pong
+```
 
 [top](#contents)
