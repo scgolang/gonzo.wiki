@@ -80,4 +80,22 @@ A reply from gonzo to a client will be of two forms:
 
 * _This method is not part of the nsmd API_
 
+## Reply
+
+The reply for this endpoint contains the address `/nsm/server/clients` followed by
+an integer `num_clients` that indicates how many clients are part of the current session.
+The arguments that follow are in groups of 6, and are described under [Client Arguments](#client-arguments).
+
+```
+/reply "/nsm/server/clients" i:num_clients [ CLIENT_ARGUMENTS [ ... CLIENT_ARGUMENTS ] ]
+```
+
+### Client Arguments
+
+`CLIENT_ARGUMENTS` in the response above consists of the following:
+
+```
+s:application_name s:capabilities s:executable i:major i:minor i:pid
+```
+
 [top](#contents)
