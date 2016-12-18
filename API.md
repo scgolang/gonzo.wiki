@@ -2,6 +2,7 @@
 
 * [Introduction](#introduction)
 * [Add Client](#add-client)
+* [List Clients](#list-clients)
 
 # Introduction
 
