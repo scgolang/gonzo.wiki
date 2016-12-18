@@ -50,6 +50,8 @@ A reply from gonzo to a client will be of two forms:
 
 * See the [nsmd documentation](http://non.tuxfamily.org/nsm/API.html#n:1.2.5.) for the list of error codes.
 
+# Commands
+
 ## Add a client
 
 ```
