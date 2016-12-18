@@ -82,7 +82,7 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 
 ### Notes
 
-* If you are writing a Go client with `github.com/scgolang/nsm` then your client is automatically announced when you call [NewClient](https://godoc.org/github.com/scgolang/nsm#NewClient). This method uses the `NSM_URL` environment variable to contact an nsm server.
+* If you are writing a Go client with [github.com/scgolang/nsm](https://github.com/scgolang/nsm) then your client is automatically announced when you call [NewClient](https://godoc.org/github.com/scgolang/nsm#NewClient). This method uses the `NSM_URL` environment variable to contact an nsm server.
 
 ## Reply
 
