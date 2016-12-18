@@ -37,8 +37,8 @@ The types of arguments supported by gonzo are exactly what is supported in OSC 1
 
 ### Replies
 
-The reply messages from gonzo are exactly what [nsmd](http://non.tuxfamily.org/nsm/API.html#n:1.2.7.) uses.
-A reply from gonzo to a client will be of two forms:
+The reply messages from gonzo are (mostly) exactly what [nsmd](http://non.tuxfamily.org/nsm/API.html#n:1.2.7.) uses.
+A reply from gonzo to a client will (usually) be of two forms:
 
 #### Success
 
