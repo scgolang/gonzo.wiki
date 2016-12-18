@@ -1,7 +1,7 @@
 # Contents
 
 * [Overview](#overview)
-*
+* [Add Client](#add-client)
 
 # Overview
 
@@ -57,7 +57,9 @@ A reply from gonzo to a client will be of two forms:
 
 [top](#contents)
 
-# Add a client
+# Add Client
+
+## Request
 
 ```
 /nsm/server/add s:name s:executable
