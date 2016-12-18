@@ -3,6 +3,7 @@
 * [Introduction](#introduction)
 * [Add Client](#add-client)
 * [List Clients](#list-clients)
+* [List Sessions](#list-sessions)
 
 # Introduction
 
@@ -70,15 +71,17 @@ A reply from gonzo to a client will (usually) be of two forms:
 
 # List Clients
 
+List clients that are part of the current session.
+
+## Notes
+
+* _This method is not part of the nsmd API_.
+
 ## Request
 
 ```
 /nsm/server/clients
 ```
-
-### Notes
-
-* _This method is not part of the nsmd API_
 
 ## Reply
 
@@ -96,6 +99,26 @@ The arguments that follow are in groups of 6, and are described under [Client Ar
 
 ```
 s:application_name s:capabilities s:executable i:major i:minor i:pid
+```
+
+### Error
+
+If there is an error then the [standard error reply](#replies) will be sent.
+
+[top](#contents)
+
+# List Sessions
+
+## Request
+
+```
+/nsm/server/list
+```
+
+## Reply
+
+```
+/reply
 ```
 
 [top](#contents)
