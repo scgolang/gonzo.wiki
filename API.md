@@ -3,6 +3,7 @@
 * [Introduction](#introduction)
 * [Add Client](#add-client)
 * [Client Announce](#client-announce)
+* [Client Logs](#client-logs)
 * [List Clients](#list-clients)
 * [List Sessions](#list-sessions)
 * [Ping](#ping)
@@ -94,6 +95,14 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 ### Notes
 
 * `name_of_session_manager` will be set to `gonzo`
+
+[top](#contents)
+
+# Client Logs
+
+## Request
+
+## Reply
 
 [top](#contents)
 
