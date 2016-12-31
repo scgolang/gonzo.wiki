@@ -161,12 +161,13 @@ an integer `num_sessions` that indicates how many sessions are visible to the go
 The arguments that follow are the names of the sessions.
 
 ```
-/reply "/nsm/server/list" i:num_sessions [s:session_name [... s:session_name]]
+/reply "/nsm/server/list" i:num_sessions i:current_session [s:session_name [... s:session_name]]
 ```
 
 ### Notes
 
 * _The reply format for this message is different than what nsmd uses._
+* The `current_session` argument is a zero-based index indicating which session is currently active.
 
 [top](#contents)
 
