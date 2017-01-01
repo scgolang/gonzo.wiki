@@ -6,6 +6,7 @@
 * [Client Logs](#client-logs)
 * [List Clients](#list-clients)
 * [List Sessions](#list-sessions)
+* [Remove Session](#remove-session)
 * [Ping](#ping)
 
 # Introduction
@@ -189,6 +190,30 @@ Request a pong from gonzo.
 
 ```
 /pong
+```
+
+[top](#contents)
+
+# Remove Session
+
+## Request
+
+```
+/nsm/session/remove s:session_name
+```
+
+## Reply
+
+If the session was removed:
+
+```
+/reply "/nsm/session/remove" s:message
+```
+
+If an error occurred:
+
+```
+/error "/nsm/session/remove" i:code s:message
 ```
 
 [top](#contents)
