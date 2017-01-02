@@ -68,7 +68,7 @@ A reply from gonzo to a client will (usually) be of two forms:
 ## Request
 
 ```
-/nsm/server/add s:name s:executable
+/nsm/server/add s:client_name s:executable
 ```
 
 # Client Announce
@@ -103,7 +103,15 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 
 ## Request
 
+```
+/nsm/client/logs s:client_name
+```
+
 ## Reply
+
+```
+/reply "/nsm/client/logs" s:file_path
+```
 
 [top](#contents)
 
