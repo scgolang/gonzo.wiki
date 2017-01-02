@@ -104,13 +104,25 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 ## Request
 
 ```
-/nsm/client/logs s:client_name
+/nsm/client/logs s:client_name [i:file_descriptor]
 ```
+
+### Notes
+
+* The `file_descriptor` argument must be either 1 (stdout) or 2 (stderr). This tells gonzo which type of output you want to see from the specified client. 
 
 ## Reply
 
+If the request succeeded:
+
 ```
 /reply "/nsm/client/logs" s:client_name i:num_log_lines [s:log_line [... s:log_line]]
+```
+
+If the request failed:
+
+```
+/error "/nsm/client/logs" i:code s:message
 ```
 
 ### Notes
