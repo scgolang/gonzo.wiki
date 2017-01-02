@@ -110,8 +110,13 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 ## Reply
 
 ```
-/reply "/nsm/client/logs" s:file_path
+/reply "/nsm/client/logs" s:client_name i:num_log_lines [s:log_line [... s:log_line]]
 ```
+
+### Notes
+
+* _This method is not part of the nsmd API._
+* Due to the limited buffer size of `*net.UDPConn` this message will contain maximum 256 log lines.
 
 [top](#contents)
 
