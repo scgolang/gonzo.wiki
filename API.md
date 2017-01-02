@@ -104,7 +104,7 @@ See the excellent [docs](http://non.tuxfamily.org/nsm/API.html#n:1.2.1.1.) for n
 ## Request
 
 ```
-/nsm/client/logs s:client_name [i:file_descriptor]
+/nsm/client/logs s:client_name i:file_descriptor
 ```
 
 ### Notes
