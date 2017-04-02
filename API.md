@@ -68,7 +68,7 @@ A reply from gonzo to a client will (usually) be of two forms:
 ## Request
 
 ```
-/nsm/server/add s:client_name s:executable
+/nsm/server/add s:client_name s:executable [i:num_args s:arg ...]
 ```
 
 # Client Announce
